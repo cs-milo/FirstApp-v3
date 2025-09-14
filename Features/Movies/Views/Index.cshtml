@@ -1,0 +1,12 @@
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model IEnumerable<dynamic>
+@{
+    ViewData["Title"] = "Movies";
+}
+<h1>Movies</h1>
+<ul>
+@foreach (var m in Model)
+{
+    <li>@m.Title (<a asp-action="Details" asp-route-id="@m.Id">details</a>)</li>
+}
+</ul>

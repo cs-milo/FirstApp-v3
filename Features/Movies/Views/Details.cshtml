@@ -1,0 +1,8 @@
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model dynamic
+@{
+    ViewData["Title"] = "Movie Details";
+}
+<h1>@Model.Title</h1>
+<p>Id: @Model.Id</p>
+<p><a asp-action="Index" class="btn btn-outline-secondary">Back to list</a></p>

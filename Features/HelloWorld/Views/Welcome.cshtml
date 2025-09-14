@@ -1,0 +1,9 @@
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@{
+    ViewData["Title"] = "Welcome";
+    var name = (string?)ViewData["Name"] ?? "Student";
+    var times = (int)(ViewData["NumTimes"] ?? 1);
+}
+<h1>Welcome, @name!</h1>
+<p>Shown @times time(s).</p>
+<p><a asp-action="Index" class="btn btn-outline-secondary">Back</a></p>

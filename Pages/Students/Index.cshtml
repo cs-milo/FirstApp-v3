@@ -1,0 +1,33 @@
+@page
+@model FirstApp.Pages.Students.IndexModel
+@{
+    ViewData["Title"] = "Students";
+}
+<h1>Students</h1>
+
+<p><a class="btn btn-primary" asp-page="./Create">Create New</a></p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(m => m.Students[0].LastName)</th>
+            <th>@Html.DisplayNameFor(m => m.Students[0].FirstMidName)</th>
+            <th>@Html.DisplayNameFor(m => m.Students[0].EnrollmentDate)</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var s in Model.Students)
+{
+    <tr>
+        <td>@s.LastName</td>
+        <td>@s.FirstMidName</td>
+        <td>@s.EnrollmentDate.ToShortDateString()</td>
+        <td>
+            <a class="btn btn-sm btn-outline-secondary" asp-page="./Edit" asp-route-id="@s.ID">Edit</a>
+            <a class="btn btn-sm btn-outline-secondary" asp-page="./Details" asp-route-id="@s.ID">Details</a>
+        </td>
+    </tr>
+}
+    </tbody>
+</table>

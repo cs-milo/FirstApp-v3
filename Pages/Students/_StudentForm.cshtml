@@ -1,0 +1,19 @@
+@model FirstApp.Models.Student
+
+<div class="mb-3">
+  <label asp-for="LastName" class="form-label"></label>
+  <input asp-for="LastName" class="form-control" />
+  <span asp-validation-for="LastName" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+  <label asp-for="FirstMidName" class="form-label"></label>
+  <input asp-for="FirstMidName" class="form-control" />
+  <span asp-validation-for="FirstMidName" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+  <label asp-for="EnrollmentDate" class="form-label"></label>
+  <input asp-for="EnrollmentDate" class="form-control" />
+  <span asp-validation-for="EnrollmentDate" class="text-danger"></span>
+</div>

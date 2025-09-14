@@ -1,0 +1,5 @@
+body { padding-bottom: 40px; }
+.visually-hidden-focusable:active, .visually-hidden-focusable:focus {
+  position: static; width: auto; height: auto; margin: 0;
+  overflow: visible; clip: auto; white-space: normal;
+}
